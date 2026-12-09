@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="NXONE symbol">
+  <title>NXONE symbol</title>
+  <rect width="160" height="160" rx="0" fill="#111111"/>
+  <g transform="translate(27.2 49.75) scale(0.77566)">
+    <path id="x-base" fill="#F0F0E9" d="M0 0L28.28 0L61.14 32.86L47 47ZM67.14 67.14L81.28 53L128.28 100L100 100Z"/>
+    <path id="x-arrow" fill="#C6FF00" d="M122 -22L136.14 -22L136.14 -7.86L28.28 100L0 100ZM90.14 -22L136.14 -22L136.14 -2L90.14 -2ZM116.14 -22L136.14 -22L136.14 24L116.14 24Z"/>
+  </g>
+</svg>
